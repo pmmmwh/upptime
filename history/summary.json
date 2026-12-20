@@ -34,16 +34,16 @@
     "url": "https://www.githubstatus.com/api/v2/status.json",
     "icon": "https://icons.duckduckgo.com/ip3/www.githubstatus.com.ico",
     "slug": "git-hub",
-    "status": "up",
-    "uptime": "98.88%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.89%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.22%",
     "time": 152,
-    "timeDay": 26,
-    "timeWeek": 76,
-    "timeMonth": 89,
+    "timeDay": 32,
+    "timeWeek": 71,
+    "timeMonth": 88,
     "timeYear": 138,
     "dailyMinutesDown": {
       "2025-12-23": 68,
@@ -122,7 +122,8 @@
       "2026-08-07": 13,
       "2026-08-06": 454,
       "2026-08-24": 52,
-      "2026-09-16": 325
+      "2026-09-16": 325,
+      "2026-12-20": 0
     }
   },
   {
