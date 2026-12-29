@@ -129,17 +129,17 @@
     "url": "https://status.slack.com/api/v2.0.0/current",
     "icon": "https://icons.duckduckgo.com/ip3/status.slack.com.ico",
     "slug": "slack",
-    "status": "up",
+    "status": "degraded",
     "uptime": "95.87%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "84.25%",
     "time": 365,
-    "timeDay": 264,
-    "timeWeek": 256,
-    "timeMonth": 271,
-    "timeYear": 375,
+    "timeDay": 222,
+    "timeWeek": 246,
+    "timeMonth": 268,
+    "timeYear": 374,
     "dailyMinutesDown": {
       "2026-01-08": 70,
       "2026-01-14": 109,
@@ -240,7 +240,8 @@
       "2026-10-12": 1164,
       "2026-10-11": 1440,
       "2026-10-10": 1440,
-      "2026-10-09": 455
+      "2026-10-09": 455,
+      "2026-12-29": 0
     }
   }
 ]
